@@ -1,0 +1,157 @@
+
+a {
+  display: inline-block;
+}
+.container {
+  max-width: 1446px;
+}
+:root {
+  --page-background: #f0f8ff;
+  --primary-color: #122732;
+  --secondary-color: #ffffff;
+}
+body {
+  background: var(--page-background) !important;
+  font-family: "Syne", sans-serif!important;
+}
+.offcanvas {
+  flex-direction: row !important;
+}
+header{
+    background: url("../img/banner-bg.png") no-repeat center/cover;
+    min-height: calc(100vh - 30px);
+}
+.banner-cls{
+    margin-top: 149px;
+}
+.heading{
+    font-size: 57px;
+}
+.heading1{
+  font-size: 40px;
+  color: var(--primary-color);
+}
+.subheading{
+    font-size: 19px;
+}
+.subheading1{
+  font-size: 15px;
+  color: #616066;
+}
+.nav-item {
+  margin-right: 81px;
+}
+
+.last-nav-item {
+  margin-right: 0;
+}
+
+.nav-btn {
+  margin-left: 256px;
+}
+
+.nav-link {
+  font-size: 18px;
+}
+
+.nav-link:hover {
+  color: var(--primary-color);
+}
+
+.active {
+  color: var(--primary-color) !important;
+}
+.btn{
+    padding: 15px 40px!important;
+    border-radius: 10px!important;
+    border: none!important;
+}
+.btn:hover{
+    background: var(--secondary-color)!important;
+    color: var(--primary-color)!important;
+    outline: 2px solid var(--primary-color)!important;
+}
+.btn-primary{
+    background: var(--primary-color)!important;
+}
+
+/* ---------------------------------------------- */
+
+.most-viewed-section,.explore-section{
+  padding-top: 75px;
+}
+.subheading1{
+  max-width: 612px;
+}
+.card-img{
+  max-width: 424px;
+  margin
+}
+.card-img>img{
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.card1{
+  border-radius: 25px!important;
+}
+.card-btns{
+  margin-top: 15px;
+}
+.card-heading{
+  font-size: 25px;
+}
+.card-subheading{
+  font-size: 25px;
+}
+.card-content{
+  margin: 16px;
+}
+
+/* ------------------------------------------ */
+
+.easiest-method{
+  padding-top: 75px;
+}
+.left-img{
+  max-width: 696px;
+}
+.left-img>img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 25px;
+}
+
+/* ---------------------------------------------- */
+
+.member-card{
+  max-width: 456px;
+}
+.member-card-img>img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+
+/* ------------------------------------------------- */
+@media screen and (max-width: 992px) {
+  .offcanvas {
+    flex-direction: column !important;
+  }
+  .navbar-nav {
+    margin: 0 auto;
+    text-align: center;
+  }
+  .nav-item,
+  .nav-btn {
+    margin: 0;
+  }
+  .banner-cls>div>div>div{
+    text-align: center;
+  }
+}
+
